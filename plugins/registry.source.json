@@ -840,6 +840,252 @@
           "role": "support"
         }
       ]
+    },
+    "outbox": {
+      "repository": "BrOKenAG/ordina-plugins",
+      "feed": "https://brokenag.github.io/ordina-plugins/plugins/outbox/manifest-v2.json",
+      "downloadPrefix": "/BrOKenAG/ordina-plugins/releases/download/",
+      "kind": "bundle",
+      "asset": "outbox.json",
+      "source": "package",
+      "published": true,
+      "sha256": "720ffd43ae25b9ebe56d4ea820038a701b4714ddd3ac6a66f3f7c077128e8818",
+      "size": 1533775,
+      "name": "Outbox",
+      "summary": "DaVinci Resolve 多时间线批量导出与 Online 交付插件",
+      "symbol": "tray.and.arrow.up",
+      "iconID": null,
+      "minClientVersion": "1.10.0",
+      "protocol": 2,
+      "capabilities": [
+        "resolve.utilityScript",
+        "macos.application"
+      ],
+      "supportDirectoryName": null,
+      "nativeMessagingHost": null,
+      "legacyNames": null,
+      "version": "0.4.0",
+      "files": [
+        {
+          "path": "Outbox.app/Contents/Info.plist",
+          "sha256": "ea55a7c494f5dbfafeace8ffa4680c6bb930be977056b34bbd126090ebac5480",
+          "size": 618,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/MacOS/Outbox",
+          "sha256": "af1b8d124a4c4f02eecf900438f1400d33e1306ce05c725e5bb24f64b4c596b4",
+          "size": 418944,
+          "role": "application",
+          "executable": true
+        },
+        {
+          "path": "Outbox.app/Contents/MacOS/OutboxMediaProbe",
+          "sha256": "436e75766349cef250560454e4d8d56a812da72a6c68c5cf45b0d192bff811ae",
+          "size": 161552,
+          "role": "application",
+          "executable": true
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/app.css",
+          "sha256": "d7ec25608721fdda4e448518c4a8485ee88d521f47f7021ad517b6a7ac847ccf",
+          "size": 9429,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/app.js",
+          "sha256": "f02d19561955c5a09fb4edc34da598e947b5e6b992db697bfb186d262a97f0c8",
+          "size": 82010,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/bridge-client.js",
+          "sha256": "c02b0242f2e77808fe0e41de2e52a43d5a478d71e551c14bdf96cc62f051df66",
+          "size": 8928,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/index.html",
+          "sha256": "07b7e23bd7bf8466fe878cab40523d1a7ecc4a9b15a63e18ad74a0d8d48e8391",
+          "size": 5260,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/icons/103.svg",
+          "sha256": "63af9d6be5e7e8a24d0603df57fe30d3ae96a3dd33c5c53ad7b572913a616028",
+          "size": 7529,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/icons/113.svg",
+          "sha256": "0d07dd76741d0f26f8c2d9b87c4b3881601c11da656108ac49df3ccfb0809d63",
+          "size": 6153,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/icons/134.svg",
+          "sha256": "1592537d79644a2f8835c0fd851ed35164887fea9f14d4528c5ca06390ed2e1f",
+          "size": 7050,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/icons/187.svg",
+          "sha256": "cb0a5549eead17c8ffd389a1f943c5ad0eb027fc073ee123eedc614d160e4a9d",
+          "size": 4036,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/icons/204.svg",
+          "sha256": "a10fd1da69d395c07b554f0857c2e1b2a6cf2a83d9d42e4031c25986bcf895f0",
+          "size": 4574,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/icons/248.svg",
+          "sha256": "47b8a7e3809a520baf88e182b882292202110e0be41ecd6e6ce4b03480a86a11",
+          "size": 5703,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/icons/36.svg",
+          "sha256": "91d5c79d71d45e6e309bc424ab022263348b2b3f770c4302fc254af3686c7b3f",
+          "size": 4739,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/manifest.json",
+          "sha256": "f02833c582c1fc1a1fb90fdfe264e61cb50cc94079ad941bff71bb409ab48b5a",
+          "size": 8146,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/ordina-ui-kit-review-candidates.css",
+          "sha256": "497f4aeabb175d462917a7aa7ea819ec8cbbd76ffe8df53e96a4ed8dd7437723",
+          "size": 1595,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/ordina-ui-kit.css",
+          "sha256": "6ef380cda69567701ac5859a321b67d9b9b24b92b26e798e5f2557110ccd389b",
+          "size": 74337,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/ordina-ui-kit.js",
+          "sha256": "2d6359e1df5c1f52c440e4cd71ecf3bce67338c12d8a019a803fd8a93bfddc35",
+          "size": 210742,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/preview.css",
+          "sha256": "2ca99ab5400a06b5716b2d69b0765ca2c75f8f96c26651373433ad48d81a6387",
+          "size": 528,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/Web/ui-kit/tokens.css",
+          "sha256": "77250cd5454f92fd0898f6d0d3b2834481524e0f2a5ea121530b18772327f205",
+          "size": 2905,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/presets/Outbox_H265_BurnSub.xml",
+          "sha256": "b9d0a70a6d596be18663f5ac6fa9001e0842c87234123001baa6359cb984cd51",
+          "size": 6272,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/presets/Outbox_H265_NoSub.xml",
+          "sha256": "366e4b01b787291b9dc1de20d03f6aecb011b634d04f8ec078be1dff3866261b",
+          "size": 6172,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/resolve_bridge/__init__.py",
+          "sha256": "4621d725912a6c8fdff2937686d13af31835134574ba9b7c0497ad2f1dc32c0f",
+          "size": 37,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/resolve_bridge/naming.py",
+          "sha256": "617238a1f75ae23cd66456baf7092b416930c4186d60f39bd858e41388abe0e9",
+          "size": 5542,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/resolve_bridge/online.py",
+          "sha256": "5372ae31da2561f33562e76bfb269ce0cf0a326773bbe023441be513ec5d6d7b",
+          "size": 7020,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/resolve_bridge/online_export.py",
+          "sha256": "aac880f8ea6654aa8bd4ab44ad0140062235b321fc5d8a0f14f99b02c892c31a",
+          "size": 6430,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/resolve_bridge/online_inplace.py",
+          "sha256": "f655c8d636a2f266dcba07caab947fd1a744c1d2687ba134778029d2e702e205",
+          "size": 8314,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/resolve_bridge/online_return.py",
+          "sha256": "0928e0198111eff998863e75d32ba7113c454c4a087509565e5dcde299d44f37",
+          "size": 18518,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/resolve_bridge/ordina_discovery.py",
+          "sha256": "8474555ed8c6f5be2e06e66eafdb99c07d77b9908d7952c44d76e6b09cefbcdc",
+          "size": 4665,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/resolve_bridge/outbox_cli.py",
+          "sha256": "fe3efb7ab6d993654be7f50ea13c299a8cb2ad09bdd3d7700d353b47fafd9fe2",
+          "size": 15333,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/resolve_bridge/presets.py",
+          "sha256": "6404ec9747cd41a17f93e25b4e47ae26eb9c71d5a8efaafa434338899437995b",
+          "size": 5235,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/resolve_bridge/render_queue.py",
+          "sha256": "06cff01dd34ccd3a68e2a7e92f6bfdd18237cb31ef8ae21f7a250f9e651d21de",
+          "size": 21803,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/Resources/resolve_bridge/visual_match.py",
+          "sha256": "ff500cd6fb11efdcfcd83368fd2d0a3dd6f19f40e0ce44ebc333a9daf10bab82",
+          "size": 4289,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.app/Contents/_CodeSignature/CodeResources",
+          "sha256": "4c6a0a0f14606147c3be1b97d04e8842e305de92af48e1f71c3577e09d2da461",
+          "size": 10152,
+          "role": "application"
+        },
+        {
+          "path": "Outbox.py",
+          "sha256": "b27616282cc26c3447c2e0a68142806c3580f83380f01294c990f356fd79dbce",
+          "size": 349,
+          "role": "utilityScript",
+          "installName": "Outbox.py"
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "070db5d35525de089fba5cce8b4c2d030285338f7f1f464b571ca012f01a6315",
+          "size": 3809,
+          "role": "metadata"
+        }
+      ]
     }
   }
 }
