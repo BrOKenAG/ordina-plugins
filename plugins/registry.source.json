@@ -10,9 +10,9 @@
       "asset": "minutes.json",
       "source": "Minutes Roughcut",
       "published": true,
-      "version": "0.4.2",
-      "sha256": "6427c459bc099bae897ddeb3df4f86acaaf6902d0097c6cddee9ed5170bd5810",
-      "size": 1329333,
+      "version": "0.4.3",
+      "sha256": "b541ad7cbe64069f6edcdbc98cb9f73040284e2e4a7ae45dcf4d7e290210f283",
+      "size": 1331601,
       "name": "Minutes Roughcut",
       "summary": "将飞书妙记划稿发送至 Resolve",
       "symbol": "text.badge.plus",
@@ -30,46 +30,46 @@
       "files": [
         {
           "path": "Minutes Roughcut.py",
-          "sha256": "7270ae24373becf0cd2cf49f0328f316c99d2a791c18b8fb6cd27ae1d2b5fe28",
-          "size": 16011,
+          "sha256": "0d3abeedb172cad1ece1551abb1b42849cadb37b7fea3dc02a030e54c66d076c",
+          "size": 16418,
           "role": "utilityScript",
           "installName": "Minutes Roughcut.py"
         },
         {
           "path": "MinutesRoughcut.app/Contents/Info.plist",
-          "sha256": "c664ad4c2f48cd5f170d25f1f24090d0bdc791412c0a4657b3aab93046dfd768",
+          "sha256": "a32c86deff53f97c7b6a54bcc20d89d7878b32d66e866248b2f789ef73b7d089",
           "size": 667,
           "role": "application"
         },
         {
           "path": "MinutesRoughcut.app/Contents/MacOS/MinutesRoughcut",
-          "sha256": "8048220d8eb3884a2f768cb217f33270e0140e5162ecad495485b6f27f6fe948",
+          "sha256": "a32148a42f3dd9ce9a0da2fad4768b7a90ea9b8e161a29ff4345cb85fde05bb8",
           "size": 202288,
           "role": "application",
           "executable": true
         },
         {
           "path": "MinutesRoughcut.app/Contents/Resources/Minutes Roughcut.py",
-          "sha256": "7270ae24373becf0cd2cf49f0328f316c99d2a791c18b8fb6cd27ae1d2b5fe28",
-          "size": 16011,
+          "sha256": "0d3abeedb172cad1ece1551abb1b42849cadb37b7fea3dc02a030e54c66d076c",
+          "size": 16418,
           "role": "application"
         },
         {
           "path": "MinutesRoughcut.app/Contents/Resources/Web/app.css",
-          "sha256": "ec1be607aedc3eba792bbfc561ca841432895dd34dcc2bcc1edf624aa1ef02b7",
-          "size": 727,
+          "sha256": "f946fb1786346381d45222b9dfb4c5120e736f2b62e17e22d9a1af28ad658290",
+          "size": 1374,
           "role": "application"
         },
         {
           "path": "MinutesRoughcut.app/Contents/Resources/Web/app.js",
-          "sha256": "1ecb54bc1871d9a702fdbfe92c149a19c17c022d1c9fa3b6f5650b2783dcb53c",
-          "size": 6748,
+          "sha256": "befa382a8746e684a4b01586ae0dbd77802ed99e090999624f7b5f9f1d8e5914",
+          "size": 6607,
           "role": "application"
         },
         {
           "path": "MinutesRoughcut.app/Contents/Resources/Web/index.html",
-          "sha256": "0e6f45342f7fd84f3d303f7140fc5e8d4080593a88efaca8356e38b340b6629a",
-          "size": 1649,
+          "sha256": "efd474076764f56658c72749135158e2381cdb10b180d48bff4ecbafd39ab7b7",
+          "size": 1727,
           "role": "application"
         },
         {
@@ -152,7 +152,7 @@
         },
         {
           "path": "MinutesRoughcut.app/Contents/_CodeSignature/CodeResources",
-          "sha256": "fbc687d6bfdc5f39520284c6bfc6af1d8ecb5f5a908b446374b476bca096a446",
+          "sha256": "899851f2d5ae828a9df2a0faf3ed55c2568204268edd6169cb3f559cbac29928",
           "size": 6496,
           "role": "application"
         },
@@ -189,7 +189,7 @@
         },
         {
           "path": "extension/manifest.json",
-          "sha256": "da5f8efba17e5f46f29439636294df78f5e9ec3e287db2b76a55431c15762494",
+          "sha256": "93bf7c27ff4e7efde0edd6f0da30a23b854c5ff32cacd137aae8c2fc3aeea2f5",
           "size": 1326,
           "role": "extension"
         },
@@ -291,20 +291,20 @@
         },
         {
           "path": "host.command",
-          "sha256": "9d106bfd4b6969ce1e5a96fa83ee5f250e151bd6beca7e56e7b6db0d7fb10762",
-          "size": 164,
+          "sha256": "3cea68eef29f99b2e916b2d95eafaa657a27d00a456977ae8ccfee6540fa6704",
+          "size": 422,
           "role": "nativeMessagingHost",
           "executable": true
         },
         {
           "path": "host.py",
-          "sha256": "822da686c39532fd30c9122c1e0465d3d13aab22f5ade0d1569d77f683d36cec",
-          "size": 2813,
+          "sha256": "87913b0e40abc9f7324e71d955999f3c6e057cc17160daaca9bcfba1b8dfb336",
+          "size": 2858,
           "role": "support"
         },
         {
           "path": "plugin.json",
-          "sha256": "0f391c451fac067317362ccbd9770c3aa1d56c69a5dc456dbfa7c8aaf668a6bd",
+          "sha256": "c1b6267da0f02e4b32da29238fd8e34591b7c3f354ff1bcd0ab2c537e905aef4",
           "size": 3070,
           "role": "metadata"
         }
