@@ -10,9 +10,9 @@
       "asset": "minutes.json",
       "source": "Minutes Roughcut",
       "published": true,
-      "version": "0.4.1",
-      "sha256": "543773da65759853b99be2d08224ddb3354a34e53eccd91ec33441b1b7456bdb",
-      "size": 1327201,
+      "version": "0.4.2",
+      "sha256": "6427c459bc099bae897ddeb3df4f86acaaf6902d0097c6cddee9ed5170bd5810",
+      "size": 1329333,
       "name": "Minutes Roughcut",
       "summary": "将飞书妙记划稿发送至 Resolve",
       "symbol": "text.badge.plus",
@@ -30,34 +30,34 @@
       "files": [
         {
           "path": "Minutes Roughcut.py",
-          "sha256": "d550e182e517d2333d6d7f51e6f8228a0dafeb74ce8b3aabda6cc536db02946f",
-          "size": 15539,
+          "sha256": "7270ae24373becf0cd2cf49f0328f316c99d2a791c18b8fb6cd27ae1d2b5fe28",
+          "size": 16011,
           "role": "utilityScript",
           "installName": "Minutes Roughcut.py"
         },
         {
           "path": "MinutesRoughcut.app/Contents/Info.plist",
-          "sha256": "2ff09778adb5cb02e2904e59c119a3499d1783be78426d03608136ef1e47acb4",
+          "sha256": "c664ad4c2f48cd5f170d25f1f24090d0bdc791412c0a4657b3aab93046dfd768",
           "size": 667,
           "role": "application"
         },
         {
           "path": "MinutesRoughcut.app/Contents/MacOS/MinutesRoughcut",
-          "sha256": "77ea7a5a448a985a0053dae0c6e9ad3879b829f52faf7e1f1ac2c0023bc96bdf",
-          "size": 201696,
+          "sha256": "8048220d8eb3884a2f768cb217f33270e0140e5162ecad495485b6f27f6fe948",
+          "size": 202288,
           "role": "application",
           "executable": true
         },
         {
           "path": "MinutesRoughcut.app/Contents/Resources/Minutes Roughcut.py",
-          "sha256": "d550e182e517d2333d6d7f51e6f8228a0dafeb74ce8b3aabda6cc536db02946f",
-          "size": 15539,
+          "sha256": "7270ae24373becf0cd2cf49f0328f316c99d2a791c18b8fb6cd27ae1d2b5fe28",
+          "size": 16011,
           "role": "application"
         },
         {
           "path": "MinutesRoughcut.app/Contents/Resources/Web/app.css",
-          "sha256": "0fdb56a0a92f3bfc841fa9d0258db486eb8e81e33cab619af249a7d507dfdb5f",
-          "size": 665,
+          "sha256": "ec1be607aedc3eba792bbfc561ca841432895dd34dcc2bcc1edf624aa1ef02b7",
+          "size": 727,
           "role": "application"
         },
         {
@@ -152,7 +152,7 @@
         },
         {
           "path": "MinutesRoughcut.app/Contents/_CodeSignature/CodeResources",
-          "sha256": "47ee2cf76b16d9b5c3c2aadd316e73a456e89b8151b533efd2d956ee99078e52",
+          "sha256": "fbc687d6bfdc5f39520284c6bfc6af1d8ecb5f5a908b446374b476bca096a446",
           "size": 6496,
           "role": "application"
         },
@@ -189,7 +189,7 @@
         },
         {
           "path": "extension/manifest.json",
-          "sha256": "0d2ef1bde7acbf290979ff9e598a6027c2da640abf0834f9fa05f749c0f36018",
+          "sha256": "da5f8efba17e5f46f29439636294df78f5e9ec3e287db2b76a55431c15762494",
           "size": 1326,
           "role": "extension"
         },
@@ -304,7 +304,7 @@
         },
         {
           "path": "plugin.json",
-          "sha256": "fc9287a28427288d38f32719e00c793f07432d4b408bfbd4baea8f78e44ecef1",
+          "sha256": "0f391c451fac067317362ccbd9770c3aa1d56c69a5dc456dbfa7c8aaf668a6bd",
           "size": 3070,
           "role": "metadata"
         }
