@@ -10,9 +10,9 @@
       "asset": "minutes.json",
       "source": "Minutes Roughcut",
       "published": true,
-      "version": "0.4.5",
-      "sha256": "259dcfbc1ec5566b5b62c2664b88b27f9ea9111db061a30fc0b40428209f37ac",
-      "size": 1345497,
+      "version": "0.4.6",
+      "sha256": "e6cacbcd7a0a7390c505a54a543091201d48ba053327a4498f019e624e70a1c7",
+      "size": 1345765,
       "name": "Minutes Roughcut",
       "summary": "将飞书妙记划稿发送至 Resolve",
       "symbol": "text.badge.plus",
@@ -30,28 +30,28 @@
       "files": [
         {
           "path": "Minutes Roughcut.py",
-          "sha256": "4dfd235d0541cc00422ea6ecd725b14067e45ad478ab22a6af362d356f84e2b0",
-          "size": 18457,
+          "sha256": "96a912e0af93294834342e3376ac7a0bb57d4ad5ff5d07f59c1d08c9480eefac",
+          "size": 18527,
           "role": "utilityScript",
           "installName": "Minutes Roughcut.py"
         },
         {
           "path": "MinutesRoughcut.app/Contents/Info.plist",
-          "sha256": "6d1718966d36e9dd70dbbf38062cbdbdc06c6a649e80d06f2074dca6d591a1cd",
+          "sha256": "7739b773eed98bd1c021e0fe2bc4976eda46f32fe5bde6b59d81c869e111672d",
           "size": 667,
           "role": "application"
         },
         {
           "path": "MinutesRoughcut.app/Contents/MacOS/MinutesRoughcut",
-          "sha256": "3bb18f55476f7618ea9e3f7e454e23ef91613572b368f37e6efc61036b834d2b",
-          "size": 202288,
+          "sha256": "2e6a4374479d9689e430fd361957bb13c6dc67aad6c3177dea3671dcbc6c0a54",
+          "size": 202352,
           "role": "application",
           "executable": true
         },
         {
           "path": "MinutesRoughcut.app/Contents/Resources/Minutes Roughcut.py",
-          "sha256": "4dfd235d0541cc00422ea6ecd725b14067e45ad478ab22a6af362d356f84e2b0",
-          "size": 18457,
+          "sha256": "96a912e0af93294834342e3376ac7a0bb57d4ad5ff5d07f59c1d08c9480eefac",
+          "size": 18527,
           "role": "application"
         },
         {
@@ -152,7 +152,7 @@
         },
         {
           "path": "MinutesRoughcut.app/Contents/_CodeSignature/CodeResources",
-          "sha256": "f6359ee3a10a5bf3428b6c92d1c8a447411f830425837f7413db3133498c81d8",
+          "sha256": "e7b98ff6f3b48148b00a89e2f169527fd71a004277f598da48e807770f6b7d45",
           "size": 6496,
           "role": "application"
         },
@@ -189,7 +189,7 @@
         },
         {
           "path": "extension/manifest.json",
-          "sha256": "a0de6c571b30aa00d51a3eabfec2a84bce10129714e9aaca9f5d687f5c0dcdeb",
+          "sha256": "598b5c19180e1a7b5b7df988c954105c06ca702bb6a580f609ae07e1ec716f64",
           "size": 1326,
           "role": "extension"
         },
@@ -304,7 +304,7 @@
         },
         {
           "path": "plugin.json",
-          "sha256": "c72efe05570c7c1c1094bb80b2184766adc22af84aa7cfb3badc89d56031eaaf",
+          "sha256": "6fbaee03f04e2ed8b1ced512f7683c7cd596111f27ab1e225ba75cc3a18f2c62",
           "size": 3070,
           "role": "metadata"
         }
