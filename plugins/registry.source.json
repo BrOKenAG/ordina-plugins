@@ -10,9 +10,9 @@
       "asset": "minutes.json",
       "source": "Minutes Roughcut",
       "published": true,
-      "version": "0.4.6",
-      "sha256": "e6cacbcd7a0a7390c505a54a543091201d48ba053327a4498f019e624e70a1c7",
-      "size": 1345765,
+      "version": "0.4.8",
+      "sha256": "fb9eaf75b1c3f3bf81af94edbf03af69f25e5e5a8240fd7fdf7ca03a3b22cb3e",
+      "size": 1345605,
       "name": "Minutes Roughcut",
       "summary": "将飞书妙记划稿发送至 Resolve",
       "symbol": "text.badge.plus",
@@ -37,13 +37,13 @@
         },
         {
           "path": "MinutesRoughcut.app/Contents/Info.plist",
-          "sha256": "7739b773eed98bd1c021e0fe2bc4976eda46f32fe5bde6b59d81c869e111672d",
-          "size": 667,
+          "sha256": "e11c6428967a94a53a1548b2d7d406930fb2f7c02542a5b32e1fc05c6f98031f",
+          "size": 700,
           "role": "application"
         },
         {
           "path": "MinutesRoughcut.app/Contents/MacOS/MinutesRoughcut",
-          "sha256": "2e6a4374479d9689e430fd361957bb13c6dc67aad6c3177dea3671dcbc6c0a54",
+          "sha256": "477e62dceb080f49e58585c1f2acae43b9d3f3cd85355a6a5935b9e967172057",
           "size": 202352,
           "role": "application",
           "executable": true
@@ -56,20 +56,20 @@
         },
         {
           "path": "MinutesRoughcut.app/Contents/Resources/Web/app.css",
-          "sha256": "2ffcec242bc457360ccf098e08c1bf87decb24934d26766e1a77438cd24c8c00",
-          "size": 3806,
+          "sha256": "534fa14bc8b78102d26369eb810ff0a3af68f6ce693059b16f5650ff98c619d2",
+          "size": 3817,
           "role": "application"
         },
         {
           "path": "MinutesRoughcut.app/Contents/Resources/Web/app.js",
-          "sha256": "7509c5e0612c442ed15564e0df7f536335c993ae088a4c142bd5738d3409586a",
-          "size": 10477,
+          "sha256": "52fcb05936de1c0b8165f0dffbe3970c2fca6e5335757a7b8990f10956c52f4b",
+          "size": 10377,
           "role": "application"
         },
         {
           "path": "MinutesRoughcut.app/Contents/Resources/Web/index.html",
-          "sha256": "85c0fd0bdba47a1c7848aef4c786bcda2b0a47c4a7667e400df86be9e55cf338",
-          "size": 1680,
+          "sha256": "1c63bcd9e5f27ddd113846d860fdd9ebf47727ace279f9da1ecb052136e6b635",
+          "size": 1615,
           "role": "application"
         },
         {
@@ -152,7 +152,7 @@
         },
         {
           "path": "MinutesRoughcut.app/Contents/_CodeSignature/CodeResources",
-          "sha256": "e7b98ff6f3b48148b00a89e2f169527fd71a004277f598da48e807770f6b7d45",
+          "sha256": "7e0dfbb93dcc028e690865db5a1644df04273500fefd25a391011d2c61d2b2b0",
           "size": 6496,
           "role": "application"
         },
@@ -189,7 +189,7 @@
         },
         {
           "path": "extension/manifest.json",
-          "sha256": "598b5c19180e1a7b5b7df988c954105c06ca702bb6a580f609ae07e1ec716f64",
+          "sha256": "c95ff55085c1f8866e544d0b3691d6059a96cf2613670ede244f75528d04b424",
           "size": 1326,
           "role": "extension"
         },
@@ -304,7 +304,7 @@
         },
         {
           "path": "plugin.json",
-          "sha256": "6fbaee03f04e2ed8b1ced512f7683c7cd596111f27ab1e225ba75cc3a18f2c62",
+          "sha256": "2582f7306c9933345c1ffcb899e0ec92df9f96477d9f099f2ea8281756178fd0",
           "size": 3070,
           "role": "metadata"
         }
